@@ -1,8 +1,42 @@
-
+import java.util.Scanner;
 public class PopcornTimer {
 
+
+	
 	public static void main(String[] args) {
-		// TODO Here will be the implementation of the timer
+		
+		int timefor1 = 205;
+		
+		System.out.println("Welcome to IPopcorn ");
+		
+		Scanner scanners = new Scanner(System.in);
+		
+	//ask for user name//
+		System.out.println("Please enter your first name: ");
+		String firstname = scanners.nextLine(); 
+		
+		System.out.println("Please enter your last name: "); 
+		String lastname = scanners.nextLine();
+		
+	// Ask user for how many popcorn packs they have
+		
+		System.out.println("Hello " + firstname + " " + lastname + ", how many Popcorn packs fo you need for today? ");
+	
+		int packsofpopcorn = scanners.nextInt();
+		
+	
+        int totalsecs = (packsofpopcorn * timefor1 );
+        
+    // Calculate the number of seconds it needs to pop the packs. 
+        int seconds = totalsecs % 60;
+        
+    //calculate the number of minutes and seconds to pop the packs.    
+        int minutes = totalsecs / 60;
+        
+        
+        System.out.println("Please set the time to " + totalsecs + " seconds");
+        
+        System.out.println("Please set the time to " + minutes + " minuets " + seconds + " seconds");
 		
 		
 	}
