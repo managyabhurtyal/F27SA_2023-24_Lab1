@@ -13,7 +13,7 @@ public class PopcornTimer {
 		
 		Scanner scanners = new Scanner(System.in);
 		
-	//ask for user name//
+	//Ask for user name
 		System.out.println("Please enter your first name: ");
 		String firstname = scanners.nextLine(); 
 		
@@ -29,16 +29,18 @@ public class PopcornTimer {
 	
         int totalsecs = (packsofpopcorn * timefor1 );
         
-    // Calculate the number of seconds it needs to pop the packs. 
+    //Calculate the number of seconds it needs to pop the packs. 
         int seconds = totalsecs % 60;
         
-    //calculate the number of minutes and seconds to pop the packs.    
+    //Calculate the number of minutes to pop the packs.    
         int minutes = totalsecs / 60;
         
-        
+    // Print message for the user to set the time in seconds  
         System.out.println("Please set the time to " + totalsecs + " seconds");
-        
+
+	// Print message for the user to set the time in minutes and seconds      
         System.out.println("Please set the time to " + minutes + " minuets " + seconds + " seconds");
+		
 		
 		
 	}
